@@ -1,4 +1,6 @@
-`users.csv` contains demographic information on the participants as well as the results of the intake and exit surveys. Participants were interviewed before the study and after completing it. The first interview date is “intake date” and the second one is “exit date”.
+`users.csv` contains demographic information on the participants as well as the results of the intake and exit surveys. Participants were interviewed before the study and after completing it.
+
+The first interview date is “intake date” and the second one is “exit date”.
 The exit survey re-administers the activity choice index, self-efficacy for physical activity and the IPAQ.
 
 
